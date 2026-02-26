@@ -1,0 +1,12 @@
+﻿using System;
+
+namespace Domain.HRMS.Exceptions
+{
+    public class BusinessException : Exception
+    {
+        public BusinessException(string message)
+            : base(message)
+        {
+        }
+    }
+}

@@ -1,0 +1,15 @@
+# React
+hrms_frontend/node_modules/
+hrms_frontend/build/
+hrms_frontend/dist/
+hrms_frontend/.env
+
+# Backend (.NET)
+**/bin/
+**/obj/
+appsettings.Development.json
+
+# IDE / OS
+.vs/
+.vscode/
+*.log
